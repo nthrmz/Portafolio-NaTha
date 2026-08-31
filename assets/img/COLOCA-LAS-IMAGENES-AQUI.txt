@@ -1,0 +1,2 @@
+Coloca aquí los archivos indicados en ../../ARCHIVOS-MULTIMEDIA.md. No borres la carpeta.
+

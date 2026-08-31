@@ -1,0 +1,2 @@
+Archivo esperado: cv-nathalie.pdf. Después activa cvReady: true en js/data.js.
+
