@@ -67,6 +67,13 @@
   // Si la imagen aún no existe, permanece el espacio con el nombre del archivo.
   function hydrateImages(root=document){root.querySelectorAll("[data-media]").forEach(box=>{
     const path=box.dataset.media,alt=box.dataset.alt||"Imagen del proyecto";
+    const previewUrl=box===$("#actual .current-grid > [data-media]")?external(data.bakeryUrl):"";
+    if(previewUrl){
+      const frame=document.createElement("iframe");
+      frame.title=alt;frame.src=previewUrl;frame.loading="lazy";
+      box.classList.add("bakery-preview");box.replaceChildren(frame);
+      return;
+    }
     box.innerHTML='<div class="media-placeholder"><div class="placeholder-label"><span>ESPACIO PARA TU IMAGEN</span><code>'+esc(path.split("/").pop())+'</code></div></div>';
     const img=new Image();img.alt=alt;img.className="media-image";img.loading=box.classList.contains("portrait")?"eager":"lazy";img.decoding="async";
     img.addEventListener("load",()=>{box.classList.add("media-ready");if(!box.closest("a")){box.tabIndex=0;box.setAttribute("role","button");box.setAttribute("aria-label","Ampliar "+alt);}});img.addEventListener("error",()=>{box.classList.remove("media-ready");img.remove();});

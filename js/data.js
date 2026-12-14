@@ -4,7 +4,7 @@ window.PORTFOLIO = {
   tiktok: "https://www.tiktok.com/@htn_olv",
   behanceName: "Athn Olivera",
   logos: {azul: "logo-natha-azul.svg", blanco: "logo-natha-blanco.svg"},
-  bakeryUrl: "", // Ejemplo: https://tu-proyecto.netlify.app
+  bakeryUrl: "https://nthrmz.github.io/AleCade---Dulce-Herencia/",
   cvReady: false, // true cuando añadas assets/docs/cv-nathalie.pdf.
   music: "assets/audio/musica-fondo.mp3",
   tools: [
